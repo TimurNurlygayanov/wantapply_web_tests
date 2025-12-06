@@ -25,14 +25,14 @@ During test development, we discovered the following bugs on the production webs
 
 ## Features
 
-- ✅ TypeScript-based tests with full type safety
-- ✅ Multi-browser testing (Chromium, Firefox, WebKit)
-- ✅ JavaScript console error monitoring
-- ✅ Page Object Model pattern for maintainability
-- ✅ Comprehensive coverage of public pages
-- ✅ HTML test reports with screenshots on failure
-- ✅ SEO verification (meta tags, sitemap, robots.txt)
-- ✅ Filter validation (job count, content, clickability)
+- TypeScript-based tests with full type safety
+- Multi-browser testing (Chromium, Firefox, WebKit)
+- JavaScript console error monitoring
+- Page Object Model pattern for maintainability
+- Comprehensive coverage of public pages
+- HTML test reports with screenshots on failure
+- SEO verification (meta tags, sitemap, robots.txt)
+- Filter validation (job count, content, clickability)
 
 ## Test Coverage
 
@@ -213,30 +213,6 @@ jobs:
           path: playwright-report/
 ```
 
-## Troubleshooting
-
-### Tests are failing with timeout errors
-- Increase timeout in `playwright.config.ts`
-- Check your internet connection
-- The website might be slow or down
-
-### Console errors are detected but seem benign
-- Review the error in the test output
-- Update `ConsoleMonitor` to filter expected errors if needed
-
-### Selectors are not finding elements
-- The website structure may have changed
-- Update page object models in `tests/pages/`
-- Use Playwright Inspector: `npm run test:debug`
-
-## Contributing
-
-When adding new tests:
-1. Create page objects in `tests/pages/` for new pages
-2. Add test specs in `tests/`
-3. Include console error monitoring
-4. Follow existing patterns and naming conventions
-5. Run tests locally before committing
 
 ## License
 
